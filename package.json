@@ -1,0 +1,42 @@
+{
+  "name": "yaksh-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "lucide-react": "^0.263.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}
+```
+
+---
+
+#### **File 2: .gitignore**
+
+1. Create a new text file
+2. Name it: `.gitignore` (yes, it starts with a dot!)
+   - **Windows:** If it won't let you, name it `gitignore.txt` first, then rename to `.gitignore`
+3. Paste this:
+```
+node_modules
+build
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
